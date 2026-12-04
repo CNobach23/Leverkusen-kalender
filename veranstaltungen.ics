@@ -6,45 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Leverkusen Veranstaltungen
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:https://lust-auf-leverkusen.de/veranstaltung/in-der-weihnachtsbaeckerei
- /
-DTSTAMP:20261203T035147Z
-DTSTART:20261203T133000Z
-DTEND:20261203T154500Z
-SUMMARY:In der Weihnachtsbäckerei
-DESCRIPTION:Eltern und Kinder ab drei Jahren backen gemeinsam Weihnachtspl
- ätzchen\, mahlen Nüsse\, schmelzen Schokolade und kneten Teige.\n\nKateg
- orie: Familie & Kinder\n\nhttps://lust-auf-leverkusen.de/veranstaltung/in-
- der-weihnachtsbaeckerei/
-LOCATION:Städtische Tageseinrichtung für Kinder\, Engelbertstraße 10\, 5
- 1381\, Leverkusen
-GEO:51.093044;7.060630
-URL:https://lust-auf-leverkusen.de/veranstaltung/in-der-weihnachtsbaeckerei
- /
-CATEGORIES:Familie & Kinder
-END:VEVENT
-BEGIN:VEVENT
-UID:https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-202
- 6-12-03-16-00/
-DTSTAMP:20261203T035147Z
-DTSTART:20261203T150000Z
-DTEND:20261203T160000Z
-SUMMARY:Lesen verleiht Flügel
-DESCRIPTION:Erleben Sie spannende Geschichten für Kinder ab 5 Jahren – u
- nsere Vorlesepat*innen freuen sich auf kleine Zuhörer! Besuchen Sie uns i
- n der Bibliothek.\n\nKategorie: Familie & Kinder\n\nhttps://lust-auf-lever
- kusen.de/veranstaltung/lesen-verleiht-fluegel-2026-12-03-16-00/
-LOCATION:Stadtbibliothek Leverkusen\, Friedrich-Ebert-Platz 3D\, 51373\, Le
- verkusen
-GEO:51.033107;6.988526
-URL:https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-202
- 6-12-03-16-00/
-CATEGORIES:Familie & Kinder
-END:VEVENT
-BEGIN:VEVENT
 UID:https://www.leverkusen.de/veranstaltungskalender/veranstaltungen/hauptk
  alender/regionaler-Warntag
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261205T110000Z
 DTEND:20261205T120000Z
 SUMMARY:Regionaler Warntag
@@ -58,7 +22,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/chempark-tour/2026-12-05-1
  4-15/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261205T131500Z
 DTEND:20261205T141500Z
 SUMMARY:Chempark Tour
@@ -76,7 +40,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/bayer-04-leverkusen/2026-1
  2-05-15-30/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261205T143000Z
 DTEND:20261205T161500Z
 SUMMARY:Bayer 04 Leverkusen vs. Bor. Mönchengladbach
@@ -93,7 +57,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/bayer-giants/2026-12-05-18
  -00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261205T170000Z
 DTEND:20261205T180000Z
 SUMMARY:Bayer Giants vs. TSG Reutlingen Ravens
@@ -108,9 +72,27 @@ URL:https://lust-auf-leverkusen.de/veranstaltung/bayer-giants/2026-12-05-18
 CATEGORIES:Spitzensport
 END:VEVENT
 BEGIN:VEVENT
+UID:https://lust-auf-leverkusen.de/veranstaltung/spelunke-back-to-the-roots
+ /
+DTSTAMP:20261204T051639Z
+DTSTART:20261205T180000Z
+DTEND:20261205T190000Z
+SUMMARY:Spelunke. Back to the Roots.
+DESCRIPTION:Die Spelunke kehrt zurück in ihren Kneipenraum: Feiert Residen
+ t-DJ @andre.lndr und tanzt zu House\, Groove und Techno von lokalen DJs.\n
+ \nKategorie: Partys & Nachtleben\n\nhttps://lust-auf-leverkusen.de/veranst
+ altung/spelunke-back-to-the-roots/
+LOCATION:Kulturausbesserungswerk KAW\, Kolberger Straße 95A\, 51381\, Leve
+ rkusen
+GEO:51.065251;7.017051
+URL:https://lust-auf-leverkusen.de/veranstaltung/spelunke-back-to-the-roots
+ /
+CATEGORIES:Partys & Nachtleben
+END:VEVENT
+BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/der-satanarchaeoluegenialk
  ohoellische-wunschpunsch/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261206T140000Z
 DTEND:20261206T151000Z
 SUMMARY:Der satanarchäolügenialkohöllische Wunschpunsch
@@ -127,7 +109,7 @@ CATEGORIES:Familie & Kinder
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/wildkraeuterfuehrung/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261206T140000Z
 DTEND:20261206T150000Z
 SUMMARY:Wildkräuterführung durch den Skulpturenpark Morsbroich
@@ -144,7 +126,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/bayer-volleys/2026-12-06-1
  6-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261206T150000Z
 DTEND:20261206T160000Z
 SUMMARY:Bayer Volleys vs. SV Bayern Lohof
@@ -160,7 +142,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/die-drei-kids-zirkus-der-r
  aetsel/2026-12-07-11-30/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261207T103000Z
 DTEND:20261207T114000Z
 SUMMARY:Die drei ??? Kids – Zirkus der Rätsel
@@ -178,7 +160,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/die-drei-kids-zirkus-der-r
  aetsel/2026-12-08-09-30/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261208T083000Z
 DTEND:20261208T094000Z
 SUMMARY:Die drei ??? Kids – Zirkus der Rätsel
@@ -196,7 +178,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/die-drei-kids-zirkus-der-r
  aetsel/2026-12-08-11-30/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261208T103000Z
 DTEND:20261208T114000Z
 SUMMARY:Die drei ??? Kids – Zirkus der Rätsel
@@ -214,7 +196,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/kunstgenuss/2026-12-08-14-
  30/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261208T133000Z
 DTEND:20261208T153000Z
 SUMMARY:KunstGenuss - Renate Behla. Die Ergänzerin.
@@ -232,7 +214,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/einfach-singen-schwangeren
  edition/2026-12-08-17-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261208T160000Z
 DTEND:20261208T170000Z
 SUMMARY:Einfach Singen. Schwangerenedition.
@@ -249,7 +231,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/museumsfloehe/2026-12-09-0
  9-30/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261209T083000Z
 DTEND:20261209T100000Z
 SUMMARY:Die Museumsflöhe. Mit Kleinkindern ins Museum Morsbroich.
@@ -266,7 +248,7 @@ CATEGORIES:Familie & Kinder
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/fledermaus-basteln/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261210T150000Z
 DTEND:20261210T160000Z
 SUMMARY:Fledermaus-Basteln
@@ -283,7 +265,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-202
  6-12-10-16-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261210T150000Z
 DTEND:20261210T160000Z
 SUMMARY:Lesen verleiht Flügel
@@ -301,7 +283,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/bayer-04-leverkusen-vs-bes
  iktas-istanbul-europaleague/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261210T200000Z
 DTEND:20261210T210000Z
 SUMMARY:Bayer 04 Leverkusen vs. Beşiktaş Istanbul. EuropaLeague.
@@ -318,7 +300,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/14-leverkusener-niesen-adv
  ents-cup/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261213
 SUMMARY:14. Leverkusener Niesen Advents-Cup
@@ -335,7 +317,7 @@ CATEGORIES:Spitzensport
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/naehcafe/2026-12-11-15-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261211T140000Z
 DTEND:20261211T170000Z
 SUMMARY:Nadel & Faden. Nähcafé
@@ -352,7 +334,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/frauentanzfest-frauenwelte
  n-2026-in-wiesdorf/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261211T180000Z
 DTEND:20261211T210000Z
 SUMMARY:Frauentanzfest. FrauenWelten 2026 in Wiesdorf.
@@ -369,7 +351,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/harfe-meets-literatur-lite
  ratur-meets-harfe-je-kaelter-die-nacht-desto-heller-die-sterne/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261211T180000Z
 DTEND:20261211T193000Z
 SUMMARY:Harfe meets Literatur – Literatur meets Harfe. Je kälter die Nac
@@ -389,7 +371,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/leverkusener-literaturcafe
  -5/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261212T130000Z
 DTEND:20261212T150000Z
 SUMMARY:Leverkusener Literaturcafé
@@ -406,7 +388,7 @@ CATEGORIES:Lesungen & Literatur
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/st-elisabeth-opladen/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261212T133000Z
 DTEND:20261212T163000Z
 SUMMARY:St. Elisabeth. Opladen.
@@ -421,7 +403,7 @@ CATEGORIES:Führungen & Touren
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/mofa-x-mas-tour/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261212T160000Z
 DTEND:20261212T170000Z
 SUMMARY:Mofa X-Mas Tour
@@ -437,7 +419,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/wings-leverkusen/2026-12-1
  2-18-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261212T170000Z
 DTEND:20261212T180000Z
 SUMMARY:WINGS Leverkusen vs. UBC Münster
@@ -454,7 +436,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/bayer-04-frauen/2026-12-13
  /
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Bayer 04 Frauen vs. 1. FC Köln
@@ -472,7 +454,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/historische-fuehrung-schlo
  ss-morsbroich-3/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261213T140000Z
 DTEND:20261213T160000Z
 SUMMARY:„Mein theurer Fritz\,…“. Schloss Morsbroich.
@@ -490,7 +472,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/bayer-giants/2026-12-13-16
  -00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261213T150000Z
 DTEND:20261213T160000Z
 SUMMARY:Bayer Giants vs. TV Langen
@@ -507,7 +489,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/lara-hoert-zu/2026-12-15-1
  6-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261215T150000Z
 DTEND:20261215T160000Z
 SUMMARY:Lara hört zu!
@@ -525,7 +507,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/schlossgespenster/2026-12-
  15-16-30/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261215T153000Z
 DTEND:20261215T163000Z
 SUMMARY:Die Schlossgespenster. Der Kunstklub für Kinder.
@@ -543,7 +525,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/museumsfloehe/2026-12-16-0
  9-30/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261216T083000Z
 DTEND:20261216T100000Z
 SUMMARY:Die Museumsflöhe. Mit Kleinkindern ins Museum Morsbroich.
@@ -561,7 +543,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/time-for-slime-9-2026-12-1
  6-15-30/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261216T143000Z
 DTEND:20261216T160000Z
 SUMMARY:Time for Slime
@@ -579,7 +561,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/norbert-loeffler-kulisse-k
  ulturbierhaus/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261216T170000Z
 DTEND:20261216T180000Z
 SUMMARY:Norbert Löffler. Kulisse KulturBierhaus.
@@ -596,7 +578,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/time-out-silent-reading-un
  d-mehr-2/2026-12-16-18-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261216T170000Z
 DTEND:20261216T200000Z
 SUMMARY:Time-out – Silent Reading und mehr
@@ -614,7 +596,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/kuscheltierparty-weihnacht
  sspecial/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261217T130000Z
 DTEND:20261217T170000Z
 SUMMARY:Kuscheltierparty. Weihnachtsspecial.
@@ -632,7 +614,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel-202
  6-12-17-16-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261217T150000Z
 DTEND:20261217T160000Z
 SUMMARY:Lesen verleiht Flügel
@@ -650,7 +632,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/cafe-gewollt/2026-12-18-16
  -00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261218T150000Z
 DTEND:20261218T170000Z
 SUMMARY:Café Gewollt
@@ -666,9 +648,25 @@ URL:https://lust-auf-leverkusen.de/veranstaltung/cafe-gewollt/2026-12-18-16
 CATEGORIES:Tipps
 END:VEVENT
 BEGIN:VEVENT
+UID:https://lust-auf-leverkusen.de/veranstaltung/abschiedsfeier-cafe-zettel
+ s-traum/
+DTSTAMP:20261204T051639Z
+DTSTART:20261219T140000Z
+DTEND:20261219T170000Z
+SUMMARY:Abschiedsfeier. Café Zettels Traum.
+DESCRIPTION:Café Zettels Traum lädt zur Abschiedsfeier mit Kaffee und Kuc
+ hen ein – Eintritt frei.\n\nKategorie: Feste & Brauchtum\n\nhttps://lust
+ -auf-leverkusen.de/veranstaltung/abschiedsfeier-cafe-zettels-traum/
+LOCATION:Café Zettel’s Traum\, Altstadtstraße 20\, 51379\, Leverkusen
+GEO:51.066886;7.001845
+URL:https://lust-auf-leverkusen.de/veranstaltung/abschiedsfeier-cafe-zettel
+ s-traum/
+CATEGORIES:Feste & Brauchtum
+END:VEVENT
+BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/bayer-04-leverkusen/2026-1
  2-19-15-30/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261219T143000Z
 DTEND:20261219T161500Z
 SUMMARY:Bayer 04 Leverkusen vs. Eintracht Frankfurt
@@ -685,7 +683,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/wings-leverkusen/2026-12-1
  9-18-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261219T170000Z
 DTEND:20261219T180000Z
 SUMMARY:WINGS Leverkusen vs. BG74 Veilchen Ladies Göttingen
@@ -702,7 +700,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/tsv-bayer-04-leverkusen/20
  26-12-20-16-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261220T150000Z
 DTEND:20261220T160000Z
 SUMMARY:TSV Bayer 04 Leverkusen vs. 1. FSV Mainz 05
@@ -719,7 +717,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/joe-bennick-winter-program
  m/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261220T170000Z
 DTEND:20261220T180000Z
 SUMMARY:Joe Bennick. Winter-Programm.
@@ -735,7 +733,7 @@ CATEGORIES:Lesungen & Literatur
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/lih-silvesterparty/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20261231T190000Z
 DTEND:20261231T200000Z
 SUMMARY:LiH Silvesterparty
@@ -751,7 +749,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/tsv-bayer-04-leverkusen/20
  27-01-02-18-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270102T170000Z
 DTEND:20270102T180000Z
 SUMMARY:TSV Bayer 04 Leverkusen vs. ESV 1927 Regensburg
@@ -768,7 +766,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/weihnachten-war-gestern-ka
  rnevalsparty-der-kadetten/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270102T175500Z
 DTEND:20270102T185500Z
 SUMMARY:Weihnachten war gestern. Karnevalsparty der Kadetten.
@@ -785,7 +783,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/bayer-giants/2027-01-03-16
  -00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270103T150000Z
 DTEND:20270103T160000Z
 SUMMARY:Bayer Giants vs. BBC Coburg
@@ -802,7 +800,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/wladimir-kaminer-muetterta
  ge/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270105T180000Z
 DTEND:20270105T190000Z
 SUMMARY:Wladimir Kaminer. Müttertage.
@@ -819,7 +817,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel/202
  7-01-07-16-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270107T150000Z
 DTEND:20270107T160000Z
 SUMMARY:Lesen verleiht Flügel
@@ -837,7 +835,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/eroeffnung-der-prinzenburg
  /
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270107T180000Z
 DTEND:20270107T190000Z
 SUMMARY:Eröffnung der Prinzenburg
@@ -855,7 +853,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/regimentsmesse-und-funkena
  ppell-kg-altstadtfunken/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270109T090000Z
 DTEND:20270109T100000Z
 SUMMARY:Regimentsmesse und Funkenappell. KG Altstadtfunken.
@@ -872,7 +870,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/kinderkarneval-kg-wiesdorf
  er-rheinkadetten/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270109T130000Z
 DTEND:20270109T140000Z
 SUMMARY:Kinderkarneval. KG Wiesdorfer Rheinkadetten.
@@ -888,7 +886,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/smesh-0e4-mma-fight-night-
  2/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270109T170000Z
 DTEND:20270109T210000Z
 SUMMARY:Smesh 04. MMA Fight Night.
@@ -905,7 +903,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/fastelovend-im-dorf-kg-gru
  en-weiss-schlebusch/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270109T180000Z
 DTEND:20270109T190000Z
 SUMMARY:Fastelovend im Dorf. KG Grün-Weiß Schlebusch.
@@ -921,9 +919,26 @@ URL:https://lust-auf-leverkusen.de/veranstaltung/fastelovend-im-dorf-kg-gru
 CATEGORIES:Karneval
 END:VEVENT
 BEGIN:VEVENT
+UID:https://lust-auf-leverkusen.de/veranstaltung/matinee-mit-ogv-kg-alstadt
+ funken/
+DTSTAMP:20261204T051639Z
+DTSTART:20270110T100000Z
+DTEND:20270110T110000Z
+SUMMARY:Geschichtsmatinee mit dem OGV. KG Alstadtfunken.
+DESCRIPTION:Feiern Sie 125 Jahre Altstadtfunken bei einer festlichen Matine
+ e gemeinsam mit dem Opladener Geschichtsverein.\n\nKategorie: Karneval\n\n
+ https://lust-auf-leverkusen.de/veranstaltung/matinee-mit-ogv-kg-alstadtfun
+ ken/
+LOCATION:KHS Im Hederichsfeld\, Im Hederichsfeld 19\, 51379\, Leverkusen
+GEO:51.064561;7.005366
+URL:https://lust-auf-leverkusen.de/veranstaltung/matinee-mit-ogv-kg-alstadt
+ funken/
+CATEGORIES:Karneval
+END:VEVENT
+BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/karnevalistischer-familien
  -fruehschoppen-kg-wiesdorfer-rheinkadetten/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270110T100000Z
 DTEND:20270110T110000Z
 SUMMARY:Karnevalistischer Familien Frühschoppen. KG Wiesdorfer Rheinkadett
@@ -939,26 +954,9 @@ URL:https://lust-auf-leverkusen.de/veranstaltung/karnevalistischer-familien
 CATEGORIES:Karneval
 END:VEVENT
 BEGIN:VEVENT
-UID:https://lust-auf-leverkusen.de/veranstaltung/matinee-mit-ogv-kg-alstadt
- funken/
-DTSTAMP:20261203T035147Z
-DTSTART:20270110T100000Z
-DTEND:20270110T110000Z
-SUMMARY:Geschichtsmatinee mit dem OGV. KG Alstadtfunken.
-DESCRIPTION:Feiern Sie 125 Jahre Altstadtfunken bei einer festlichen Matine
- e gemeinsam mit dem Opladener Geschichtsverein.\n\nKategorie: Karneval\n\n
- https://lust-auf-leverkusen.de/veranstaltung/matinee-mit-ogv-kg-alstadtfun
- ken/
-LOCATION:KHS Im Hederichsfeld\, Im Hederichsfeld 19\, 51379\, Leverkusen
-GEO:51.064561;7.005366
-URL:https://lust-auf-leverkusen.de/veranstaltung/matinee-mit-ogv-kg-alstadt
- funken/
-CATEGORIES:Karneval
-END:VEVENT
-BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/kostuemrausch-2027-kostuem
  tauschboerse-der-avea/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270110T110000Z
 DTEND:20270110T170000Z
 SUMMARY:Kostümrausch 2027. Kostümtauschbörse der AVEA.
@@ -975,7 +973,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/jecke-maedchensitzung-kg-s
  tadtgarde-opladen/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270110T120000Z
 DTEND:20270110T130000Z
 SUMMARY:Jecke Mädchensitzung. KG Stadtgarde Opladen.
@@ -992,7 +990,7 @@ CATEGORIES:Karneval
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/leev-maedcher-sitzung/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270114T140000Z
 DTEND:20270114T150000Z
 SUMMARY:LEeV Mädcher
@@ -1009,7 +1007,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel/202
  7-01-14-16-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270114T150000Z
 DTEND:20270114T160000Z
 SUMMARY:Lesen verleiht Flügel
@@ -1027,7 +1025,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/kok-sitzung-komitee-oplade
  ner-karneval-1934/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270115T173000Z
 DTEND:20270115T183000Z
 SUMMARY:KOK-Sitzung. Komitee Opladener Karneval 1934.
@@ -1042,9 +1040,26 @@ URL:https://lust-auf-leverkusen.de/veranstaltung/kok-sitzung-komitee-oplade
 CATEGORIES:Karneval
 END:VEVENT
 BEGIN:VEVENT
+UID:https://lust-auf-leverkusen.de/veranstaltung/kindersitzung-der-kg-gruen
+ -weiss-schlebusch/
+DTSTAMP:20261204T051639Z
+DTSTART:20270116T131100Z
+DTEND:20270116T141100Z
+SUMMARY:Kindersitzung der KG „Grün-Weiß“ Schlebusch
+DESCRIPTION:Die KG „Grün-Weiß“ Schlebusch lädt Kinder zur traditione
+ llen Kindersitzung mit fröhlichem Karnevalstreiben im Feierraum der Gesam
+ tschule Schlebusch ein.\n\nKategorie: Karneval\n\nhttps://lust-auf-leverku
+ sen.de/veranstaltung/kindersitzung-der-kg-gruen-weiss-schlebusch/
+LOCATION:Städtische Gesamtschule Leverkusen-Schlebusch\, Ophovener Straße
+  4\,\, 51375\, Leverkusen
+URL:https://lust-auf-leverkusen.de/veranstaltung/kindersitzung-der-kg-gruen
+ -weiss-schlebusch/
+CATEGORIES:Karneval
+END:VEVENT
+BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/hmj-familiensitzung-kg-het
  doerper-maedche-un-junge-vun-93-kopie/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270116T174500Z
 DTEND:20270116T184500Z
 SUMMARY:HMJ Familiensitzung. KG Hetdörper Mädche un Junge vun ´93.
@@ -1061,7 +1076,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/fastelovendsdanz-un-taeter
  ae-kg-prinzengarde-opladen/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270116T181100Z
 DTEND:20270116T191100Z
 SUMMARY:Fastelovendsdanz … un Täterä. KG Prinzengarde Opladen.
@@ -1078,7 +1093,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/bayer-04-frauen/2027-01-17
  /
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Bayer 04 Frauen vs. RB Leipzig
@@ -1096,7 +1111,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/herrensitzung-kg-gruen-wei
  ss-schlebusch/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270117T102000Z
 DTEND:20270117T112000Z
 SUMMARY:Herrensitzung. KG Grün-Weiß Schlebusch.
@@ -1113,7 +1128,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/kindersitzung-kg-neustadtf
  unken/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270117T120000Z
 DTEND:20270117T130000Z
 SUMMARY:Kindersitzung. KG Neustadtfunken.
@@ -1130,7 +1145,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/lustige-kindersitzung-kg-s
  tadtgarde-opladen/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270117T130000Z
 DTEND:20270117T140000Z
 SUMMARY:Lustige Kindersitzung. KG Stadtgarde Opladen.
@@ -1147,7 +1162,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/kindersitzung-kg-steckepae
  aed/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270117T131100Z
 DTEND:20270117T141100Z
 SUMMARY:Kindersitzung. KG Steckepääd.
@@ -1165,7 +1180,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/bayer-giants/2027-01-17-16
  -00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270117T150000Z
 DTEND:20270117T160000Z
 SUMMARY:Bayer Giants vs. SV Fellbach Flashers
@@ -1182,7 +1197,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/bayer-04-leverkusen/2027-0
  1-17-17-30/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270117T163000Z
 DTEND:20270117T181500Z
 SUMMARY:Bayer 04 Leverkusen vs. Schalke 04
@@ -1199,7 +1214,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/von-den-socken/2027-01-19-
  09-30/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270119T083000Z
 DTEND:20270119T091000Z
 SUMMARY:Von den Socken. Ein Waschmaschinenmärchen.
@@ -1217,7 +1232,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/von-den-socken/2027-01-19-
  11-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270119T100000Z
 DTEND:20270119T104000Z
 SUMMARY:Von den Socken. Ein Waschmaschinenmärchen.
@@ -1235,7 +1250,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel/202
  7-01-21-16-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270121T150000Z
 DTEND:20270121T160000Z
 SUMMARY:Lesen verleiht Flügel
@@ -1253,7 +1268,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/bayer-04-leverkusen-vs-fc-
  salzburg-europaleague/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270121T200000Z
 DTEND:20270121T210000Z
 SUMMARY:Bayer 04 Leverkusen vs. FC Salzburg. EuropaLeague.
@@ -1270,7 +1285,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/dat-es-fastelovend-de-sitz
  ung-op-ahl-koelsche-art/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270122T180000Z
 DTEND:20270122T190000Z
 SUMMARY:Dat es fastelovend. De Sitzung op ahl kölsche Art.
@@ -1287,7 +1302,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/oekumenische-andaach-op-sc
  hliebijer-platt-kg-gruen-weiss-schlebusch/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270123T150000Z
 DTEND:20270123T160000Z
 SUMMARY:Ökumenische Andaach op Schliebijer Platt. KG Grün-Weiß Schlebusc
@@ -1306,7 +1321,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/tsv-bayer-04-leverkusen/20
  27-01-23-18-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270123T170000Z
 DTEND:20270123T180000Z
 SUMMARY:TSV Bayer 04 Leverkusen vs. SV Werder Bremen
@@ -1323,7 +1338,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/wings-leverkusen/2027-01-2
  3-18-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270123T170000Z
 DTEND:20270123T180000Z
 SUMMARY:WINGS Leverkusen vs. BG 89 Hurricans Rotenburg
@@ -1340,7 +1355,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/kostuemsitzung-kg-prinzeng
  arde-leverkusen-1937/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270123T180000Z
 DTEND:20270123T190000Z
 SUMMARY:Kostümsitzung. KG Prinzengarde Leverkusen 1937.
@@ -1357,7 +1372,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/grosse-gardesitzung-kg-sta
  dtgarde-opladen/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270123T181100Z
 DTEND:20270123T191100Z
 SUMMARY:Große Gardesitzung. KG Stadtgarde Opladen.
@@ -1374,7 +1389,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/feldmesse-kg-neustadtfunke
  n-opladen/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270124T083000Z
 DTEND:20270124T093000Z
 SUMMARY:Feldmesse. KG Neustadtfunken Opladen
@@ -1390,7 +1405,7 @@ CATEGORIES:Karneval
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/leev-junge/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270124T130000Z
 DTEND:20270124T140000Z
 SUMMARY:LEeV Junge
@@ -1405,7 +1420,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/kinderkarneval-tanzkorps-r
  heinflotte/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270124T131100Z
 DTEND:20270124T141100Z
 SUMMARY:Kinderkarneval. Tanzkorps Rheinflotte.
@@ -1422,7 +1437,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/bayer-volleys/2027-01-24-1
  6-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270124T150000Z
 DTEND:20270124T160000Z
 SUMMARY:Bayer Volleys vs. DSHS SnowTrex Köln
@@ -1438,7 +1453,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/bayer-04-leverkusen/2027-0
  1-24-17-30/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270124T163000Z
 DTEND:20270124T181500Z
 SUMMARY:Bayer 04 Leverkusen SV Elversberg
@@ -1454,7 +1469,7 @@ CATEGORIES:Spitzensport
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/fruende-fiere-fastelovend/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270126T180000Z
 DTEND:20270126T190000Z
 SUMMARY:Fründe Fiere Fastelovend
@@ -1470,7 +1485,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/maedchensitzung-kg-altstad
  tfunken/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270127T133000Z
 DTEND:20270127T143000Z
 SUMMARY:Mädchensitzung. KG Altstadtfunken.
@@ -1487,7 +1502,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/bayer-giants/2027-01-27-19
  -30/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270127T183000Z
 DTEND:20270127T193000Z
 SUMMARY:Bayer Giants vs. SKYLINERS Juniors
@@ -1504,7 +1519,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/lesen-verleiht-fluegel/202
  7-01-28-16-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270128T150000Z
 DTEND:20270128T160000Z
 SUMMARY:Lesen verleiht Flügel
@@ -1522,7 +1537,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/die-grosse-km-sitzung-karn
  evalsfreunde-manfort-1930/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270128T181100Z
 DTEND:20270128T191100Z
 SUMMARY:Die Grosse KM-Sitzung. Karnevalsfreunde Manfort 1930.
@@ -1538,7 +1553,7 @@ CATEGORIES:Karneval
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/leverkusen-singt/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270129T181100Z
 DTEND:20270129T191100Z
 SUMMARY:Leverkusen singt 2027!
@@ -1555,7 +1570,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/tsv-bayer-04-leverkusen/20
  27-01-30-18-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270130T170000Z
 DTEND:20270130T180000Z
 SUMMARY:TSV Bayer 04 Leverkusen vs. HC Rödertal
@@ -1572,7 +1587,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/grosse-manforter-jeckensit
  zung-kg-fidelio-manfort-1948/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270130T181100Z
 DTEND:20270130T191100Z
 SUMMARY:Grosse Manforter Jeckensitzung. KG Fidelio-Manfort 1948.
@@ -1589,7 +1604,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/bayer-04-frauen/2027-01-31
  /
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Bayer 04 Frauen vs. TSG 1899 Hoffenheim
@@ -1605,9 +1620,26 @@ URL:https://lust-auf-leverkusen.de/veranstaltung/bayer-04-frauen/2027-01-31
 CATEGORIES:Spitzensport
 END:VEVENT
 BEGIN:VEVENT
+UID:https://lust-auf-leverkusen.de/veranstaltung/adler-modellspielzeugmaerk
+ te/2027-01-31-11-00/
+DTSTAMP:20261204T051639Z
+DTSTART:20270131T100000Z
+DTEND:20270131T140000Z
+SUMMARY:Adler Modellspielzeugmärkte
+DESCRIPTION:Entdecke seltene Modelleisenbahnen\, Modellautos\, Blechspielze
+ ug und mehr – kaufen\, tauschen und verkaufen bei den Adler Modellspielz
+ eugmärkten.\n\nKategorie: Märkte & Messen\n\nhttps://lust-auf-leverkusen
+ .de/veranstaltung/adler-modellspielzeugmaerkte/2027-01-31-11-00/
+LOCATION:Forum Leverkusen\, Am Büchelter Hof 9\, 51373\, Leverkusen
+GEO:51.034695;6.989814
+URL:https://lust-auf-leverkusen.de/veranstaltung/adler-modellspielzeugmaerk
+ te/2027-01-31-11-00/
+CATEGORIES:Märkte & Messen
+END:VEVENT
+BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/kinderkostuemfest-kg-fidel
  io-manfort-1948/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270131T130000Z
 DTEND:20270131T140000Z
 SUMMARY:Kinderkostümfest. KG Fidelio-Manfort 1948.
@@ -1622,24 +1654,9 @@ URL:https://lust-auf-leverkusen.de/veranstaltung/kinderkostuemfest-kg-fidel
 CATEGORIES:Karneval
 END:VEVENT
 BEGIN:VEVENT
-UID:https://lust-auf-leverkusen.de/veranstaltung/leev-paenz/
-DTSTAMP:20261203T035147Z
-DTSTART:20270131T130000Z
-DTEND:20270131T140000Z
-SUMMARY:LEeV Pänz
-DESCRIPTION:Erlebt beim Kinderkarneval „LEeV Pänz“ Musik\, Geschichten
- \, Tanz\, Kinderschminken und weitere Familienattraktionen mit Tom Lehel u
- nd den Roten Funken.\n\nKategorie: Karneval\n\nhttps://lust-auf-leverkusen
- .de/veranstaltung/leev-paenz/
-LOCATION:Forum Leverkusen\, Am Büchelter Hof 9\, 51373\, Leverkusen
-GEO:51.034695;6.989814
-URL:https://lust-auf-leverkusen.de/veranstaltung/leev-paenz/
-CATEGORIES:Karneval
-END:VEVENT
-BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/weiberfastnacht-naerrische
  -kolpingsfamilie-opladen/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270204T130000Z
 DTEND:20270204T140000Z
 SUMMARY:Weiberfastnacht. Närrische Kolpingsfamilie Opladen.
@@ -1656,7 +1673,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/weiberfastnacht-kg-neustad
  tfunken-2/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270204T160000Z
 DTEND:20270204T170000Z
 SUMMARY:Weiberfastnacht. KG Neustadtfunken.
@@ -1672,7 +1689,7 @@ CATEGORIES:Feste & Brauchtum
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/naehcafe/2027-02-05-15-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270205T140000Z
 DTEND:20270205T170000Z
 SUMMARY:Nadel & Faden. Nähcafé
@@ -1689,7 +1706,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/bayer-04-leverkusen/2027-0
  2-06/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Bayer 04 Leverkusen vs. FC Augsburg
@@ -1706,7 +1723,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/chempark-tour/2027-02-06-1
  4-15/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270206T131500Z
 DTEND:20270206T141500Z
 SUMMARY:Chempark Tour
@@ -1724,7 +1741,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/wings-leverkusen/2027-02-0
  6-18-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270206T170000Z
 DTEND:20270206T180000Z
 SUMMARY:WINGS Leverkusen vs. New Basket Oberhausen
@@ -1741,7 +1758,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/bayer-volleys/2027-02-06-1
  9-30/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270206T183000Z
 DTEND:20270206T193000Z
 SUMMARY:Bayer Volleys vs. SCU Emlichheim
@@ -1757,7 +1774,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/bayer-volleys/2027-02-07-1
  6-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270207T150000Z
 DTEND:20270207T160000Z
 SUMMARY:Bayer Volleys vs. Wildcats Stralsund
@@ -1773,7 +1790,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/familiensitzung-naerrische
  -kolpingsfamilie-opladen/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270207T180000Z
 DTEND:20270207T190000Z
 SUMMARY:Familiensitzung. Närrische Kolpingsfamilie Opladen.
@@ -1790,7 +1807,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/weiberfastnacht-kg-neustad
  tfunken/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270208T130000Z
 DTEND:20270208T140000Z
 SUMMARY:Rosenmontagsausklang. KG Neustadtfunken.
@@ -1808,7 +1825,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/naerrischer-ausklang-naerr
  ische-kolpingsfamilie-opladen/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270208T150000Z
 DTEND:20270208T160000Z
 SUMMARY:Närrischer Ausklang. Närrische Kolpingsfamilie Opladen.
@@ -1825,7 +1842,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/bayer-giants/2027-02-12-19
  -30/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270212T183000Z
 DTEND:20270212T193000Z
 SUMMARY:Bayer Giants vs. Dragons Rhöndorf
@@ -1842,7 +1859,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/liebe-glueck-die-hochzeits
  messe/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270214T110000Z
 DTEND:20270214T160000Z
 SUMMARY:LIEBE & GLÜCK. DIE HOCHZEITSMESSE.
@@ -1857,9 +1874,27 @@ URL:https://lust-auf-leverkusen.de/veranstaltung/liebe-glueck-die-hochzeits
 CATEGORIES:Märkte & Messen
 END:VEVENT
 BEGIN:VEVENT
+UID:https://lust-auf-leverkusen.de/veranstaltung/klemens-buesch-und-michael
+ -porr-ich-wiederhol-mich-nur-ungern/2027-02-18-20-00/
+DTSTAMP:20261204T051639Z
+DTSTART:20270218T190000Z
+DTEND:20270218T200000Z
+SUMMARY:Klemens Büsch und Michael Porr. Ich wiederhol mich nur ungern…
+DESCRIPTION:Michael Porr und Klemens Büsch verbinden Songs\, Texte und fei
+ nen Humor zu einer musikalischen Reise durch die vielen Facetten der Wiede
+ rholung.\n\nKategorie: Lesungen & Literatur\n\nhttps://lust-auf-leverkusen
+ .de/veranstaltung/klemens-buesch-und-michael-porr-ich-wiederhol-mich-nur-u
+ ngern/2027-02-18-20-00/
+LOCATION:Junges Theater Leverkusen\, Karlstraße 9A\, 51379\, Leverkusen
+GEO:51.061949;7.005747
+URL:https://lust-auf-leverkusen.de/veranstaltung/klemens-buesch-und-michael
+ -porr-ich-wiederhol-mich-nur-ungern/2027-02-18-20-00/
+CATEGORIES:Lesungen & Literatur
+END:VEVENT
+BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/liebe-und-andere-begehrlic
  hkeiten-szenische-lesung-mit-musik/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270219T173000Z
 DTEND:20270219T190000Z
 SUMMARY:Liebe und andere Begehrlichkeiten. Szenische Lesung mit Musik.
@@ -1875,9 +1910,45 @@ URL:https://lust-auf-leverkusen.de/veranstaltung/liebe-und-andere-begehrlic
 CATEGORIES:Lesungen & Literatur
 END:VEVENT
 BEGIN:VEVENT
+UID:https://lust-auf-leverkusen.de/veranstaltung/klemens-buesch-und-michael
+ -porr-ich-wiederhol-mich-nur-ungern/2027-02-19-20-00/
+DTSTAMP:20261204T051639Z
+DTSTART:20270219T190000Z
+DTEND:20270219T200000Z
+SUMMARY:Klemens Büsch und Michael Porr. Ich wiederhol mich nur ungern…
+DESCRIPTION:Michael Porr und Klemens Büsch verbinden Songs\, Texte und fei
+ nen Humor zu einer musikalischen Reise durch die vielen Facetten der Wiede
+ rholung.\n\nKategorie: Lesungen & Literatur\n\nhttps://lust-auf-leverkusen
+ .de/veranstaltung/klemens-buesch-und-michael-porr-ich-wiederhol-mich-nur-u
+ ngern/2027-02-19-20-00/
+LOCATION:Junges Theater Leverkusen\, Karlstraße 9A\, 51379\, Leverkusen
+GEO:51.061949;7.005747
+URL:https://lust-auf-leverkusen.de/veranstaltung/klemens-buesch-und-michael
+ -porr-ich-wiederhol-mich-nur-ungern/2027-02-19-20-00/
+CATEGORIES:Lesungen & Literatur
+END:VEVENT
+BEGIN:VEVENT
+UID:https://lust-auf-leverkusen.de/veranstaltung/klemens-buesch-und-michael
+ -porr-ich-wiederhol-mich-nur-ungern/2027-02-20-20-00/
+DTSTAMP:20261204T051639Z
+DTSTART:20270220T190000Z
+DTEND:20270220T200000Z
+SUMMARY:Klemens Büsch und Michael Porr. Ich wiederhol mich nur ungern…
+DESCRIPTION:Michael Porr und Klemens Büsch verbinden Songs\, Texte und fei
+ nen Humor zu einer musikalischen Reise durch die vielen Facetten der Wiede
+ rholung.\n\nKategorie: Lesungen & Literatur\n\nhttps://lust-auf-leverkusen
+ .de/veranstaltung/klemens-buesch-und-michael-porr-ich-wiederhol-mich-nur-u
+ ngern/2027-02-20-20-00/
+LOCATION:Junges Theater Leverkusen\, Karlstraße 9A\, 51379\, Leverkusen
+GEO:51.061949;7.005747
+URL:https://lust-auf-leverkusen.de/veranstaltung/klemens-buesch-und-michael
+ -porr-ich-wiederhol-mich-nur-ungern/2027-02-20-20-00/
+CATEGORIES:Lesungen & Literatur
+END:VEVENT
+BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/haendel-on-hands/2027-02-2
  1-18-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270221T170000Z
 DTEND:20270221T181000Z
 SUMMARY:Händel on Hands
@@ -1893,9 +1964,27 @@ URL:https://lust-auf-leverkusen.de/veranstaltung/haendel-on-hands/2027-02-2
 CATEGORIES:Familie & Kinder
 END:VEVENT
 BEGIN:VEVENT
+UID:https://lust-auf-leverkusen.de/veranstaltung/klemens-buesch-und-michael
+ -porr-ich-wiederhol-mich-nur-ungern/2027-02-21-20-00/
+DTSTAMP:20261204T051639Z
+DTSTART:20270221T190000Z
+DTEND:20270221T200000Z
+SUMMARY:Klemens Büsch und Michael Porr. Ich wiederhol mich nur ungern…
+DESCRIPTION:Michael Porr und Klemens Büsch verbinden Songs\, Texte und fei
+ nen Humor zu einer musikalischen Reise durch die vielen Facetten der Wiede
+ rholung.\n\nKategorie: Lesungen & Literatur\n\nhttps://lust-auf-leverkusen
+ .de/veranstaltung/klemens-buesch-und-michael-porr-ich-wiederhol-mich-nur-u
+ ngern/2027-02-21-20-00/
+LOCATION:Junges Theater Leverkusen\, Karlstraße 9A\, 51379\, Leverkusen
+GEO:51.061949;7.005747
+URL:https://lust-auf-leverkusen.de/veranstaltung/klemens-buesch-und-michael
+ -porr-ich-wiederhol-mich-nur-ungern/2027-02-21-20-00/
+CATEGORIES:Lesungen & Literatur
+END:VEVENT
+BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/haendel-on-hands-2027-02-2
  2-10-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270222T090000Z
 DTEND:20270222T101000Z
 SUMMARY:Händel on Hands
@@ -1913,7 +2002,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/himmelwaerts/2027-03-02-09
  -30/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270302T083000Z
 DTEND:20270302T094000Z
 SUMMARY:Himmelwärts
@@ -1931,7 +2020,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/himmelwaerts/2027-03-02-11
  -30/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270302T103000Z
 DTEND:20270302T114000Z
 SUMMARY:Himmelwärts
@@ -1948,7 +2037,7 @@ CATEGORIES:Familie & Kinder
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/naehcafe/2027-03-05-15-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270305T140000Z
 DTEND:20270305T170000Z
 SUMMARY:Nadel & Faden. Nähcafé
@@ -1965,7 +2054,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/chempark-tour/2027-03-06-1
  4-15/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270306T131500Z
 DTEND:20270306T141500Z
 SUMMARY:Chempark Tour
@@ -1982,7 +2071,7 @@ CATEGORIES:Führungen & Touren
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/naehcafe/2027-04-02-15-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270402T130000Z
 DTEND:20270402T160000Z
 SUMMARY:Nadel & Faden. Nähcafé
@@ -1999,7 +2088,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/chempark-tour/2027-04-03-1
  4-15/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270403T121500Z
 DTEND:20270403T131500Z
 SUMMARY:Chempark Tour
@@ -2016,7 +2105,7 @@ CATEGORIES:Führungen & Touren
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/baeaeaem/2027-04-06-09-30/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270406T073000Z
 DTEND:20270406T081500Z
 SUMMARY:BÄÄÄM
@@ -2032,7 +2121,7 @@ CATEGORIES:Familie & Kinder
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/baeaeaem/2027-04-06-11-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270406T090000Z
 DTEND:20270406T094500Z
 SUMMARY:BÄÄÄM
@@ -2048,7 +2137,7 @@ CATEGORIES:Familie & Kinder
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/frank-goosen-lovely-rita/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270414T180000Z
 DTEND:20270414T190000Z
 SUMMARY:Frank Goosen. Lovely Rita.
@@ -2062,9 +2151,26 @@ URL:https://lust-auf-leverkusen.de/veranstaltung/frank-goosen-lovely-rita/
 CATEGORIES:Lesungen & Literatur
 END:VEVENT
 BEGIN:VEVENT
+UID:https://lust-auf-leverkusen.de/veranstaltung/adler-modellspielzeugmaerk
+ te/2027-04-18-11-00/
+DTSTAMP:20261204T051639Z
+DTSTART:20270418T090000Z
+DTEND:20270418T130000Z
+SUMMARY:Adler Modellspielzeugmärkte
+DESCRIPTION:Entdecke seltene Modelleisenbahnen\, Modellautos\, Blechspielze
+ ug und mehr – kaufen\, tauschen und verkaufen bei den Adler Modellspielz
+ eugmärkten.\n\nKategorie: Märkte & Messen\n\nhttps://lust-auf-leverkusen
+ .de/veranstaltung/adler-modellspielzeugmaerkte/2027-04-18-11-00/
+LOCATION:Forum Leverkusen\, Am Büchelter Hof 9\, 51373\, Leverkusen
+GEO:51.034695;6.989814
+URL:https://lust-auf-leverkusen.de/veranstaltung/adler-modellspielzeugmaerk
+ te/2027-04-18-11-00/
+CATEGORIES:Märkte & Messen
+END:VEVENT
+BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/die-geschichte-von-taira-n
  eue-interpretation/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270424T110000Z
 DTEND:20270424T130000Z
 SUMMARY:Die Geschichte von Taira. Neue Interpretation.
@@ -2082,7 +2188,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/roland-jankowsky-overis-ba
  ck-die-lesung/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270425T160000Z
 DTEND:20270425T170000Z
 SUMMARY:Roland Jankowsky. „Over…is back!“ Die Lesung.
@@ -2099,7 +2205,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/mensch-michel-friedman-lie
  beserklaerung-eines-verzweifelten-demokraten-von-und-mit-michel-friedman/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270426T170000Z
 DTEND:20270426T180000Z
 SUMMARY:Mensch! Michel Friedman.
@@ -2117,7 +2223,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/hofflohmarkt-leimbacher-be
  rg-schlebusch/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270502T080000Z
 DTEND:20270502T140000Z
 SUMMARY:Hofflohmarkt Leimbacher Berg. Schlebusch.
@@ -2133,7 +2239,7 @@ CATEGORIES:Märkte & Messen
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/naehcafe/2027-05-07-15-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270507T130000Z
 DTEND:20270507T160000Z
 SUMMARY:Nadel & Faden. Nähcafé
@@ -2150,7 +2256,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/als-der-kleine-koriander-k
  am/2027-05-10-15-30/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270510T133000Z
 DTEND:20270510T141500Z
 SUMMARY:Als der kleine Koriander kam
@@ -2168,7 +2274,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/als-der-kleine-koriander-k
  am-2027-05-11-09-30/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270511T073000Z
 DTEND:20270511T081500Z
 SUMMARY:Als der kleine Koriander kam
@@ -2184,26 +2290,27 @@ URL:https://lust-auf-leverkusen.de/veranstaltung/als-der-kleine-koriander-k
 CATEGORIES:Familie & Kinder
 END:VEVENT
 BEGIN:VEVENT
-UID:https://lust-auf-leverkusen.de/veranstaltung/hofflohmarkt-in-der-waldsi
- edlung-schlebusch/
-DTSTAMP:20261203T035147Z
-DTSTART:20270523T090000Z
-DTEND:20270523T150000Z
-SUMMARY:Hofflohmarkt Waldsiedlung. Schlebusch.
-DESCRIPTION:Schlendern Sie durch die Waldsiedlung und entdecken Sie beim na
- chbarschaftlichen Hofflohmarkt Leverkusen-Schlebusch aus einer neuen Persp
- ektive.\n\nKategorie: Märkte & Messen\n\nhttps://lust-auf-leverkusen.de/v
- eranstaltung/hofflohmarkt-in-der-waldsiedlung-schlebusch/
-LOCATION:Waldsiedlung (Leverkusen-Schlebusch)
-GEO:51.022953;7.051296
-URL:https://lust-auf-leverkusen.de/veranstaltung/hofflohmarkt-in-der-waldsi
- edlung-schlebusch/
-CATEGORIES:Märkte & Messen
+UID:https://lust-auf-leverkusen.de/veranstaltung/als-der-kleine-koriander-k
+ am-2027-05-11-11-00/
+DTSTAMP:20261204T051639Z
+DTSTART:20270511T090000Z
+DTEND:20270511T094500Z
+SUMMARY:Als der kleine Koriander kam
+DESCRIPTION:Erlebe ein bezauberndes Figurentheater über Toleranz und das E
+ ntdecken des Unbekannten – lass dich von den Tuchlingen überraschen!\n\
+ nKategorie: Familie & Kinder\n\nhttps://lust-auf-leverkusen.de/veranstaltu
+ ng/als-der-kleine-koriander-kam-2027-05-11-11-00/
+LOCATION:Forum Leverkusen - r_2a0a126e\, Am Büchelter Hof 9\, 51373\, Leve
+ rkusen
+GEO:51.034695;6.989814
+URL:https://lust-auf-leverkusen.de/veranstaltung/als-der-kleine-koriander-k
+ am-2027-05-11-11-00/
+CATEGORIES:Familie & Kinder
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/hofflohmarkt-kolonie-ii-an
  na-wiesdorf/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270523T090000Z
 DTEND:20270523T150000Z
 SUMMARY:Hofflohmarkt Kolonie II Anna. Wiesdorf.
@@ -2218,8 +2325,25 @@ URL:https://lust-auf-leverkusen.de/veranstaltung/hofflohmarkt-kolonie-ii-an
 CATEGORIES:Märkte & Messen
 END:VEVENT
 BEGIN:VEVENT
+UID:https://lust-auf-leverkusen.de/veranstaltung/hofflohmarkt-in-der-waldsi
+ edlung-schlebusch/
+DTSTAMP:20261204T051639Z
+DTSTART:20270523T090000Z
+DTEND:20270523T150000Z
+SUMMARY:Hofflohmarkt Waldsiedlung. Schlebusch.
+DESCRIPTION:Schlendern Sie durch die Waldsiedlung und entdecken Sie beim na
+ chbarschaftlichen Hofflohmarkt Leverkusen-Schlebusch aus einer neuen Persp
+ ektive.\n\nKategorie: Märkte & Messen\n\nhttps://lust-auf-leverkusen.de/v
+ eranstaltung/hofflohmarkt-in-der-waldsiedlung-schlebusch/
+LOCATION:Waldsiedlung (Leverkusen-Schlebusch)
+GEO:51.022953;7.051296
+URL:https://lust-auf-leverkusen.de/veranstaltung/hofflohmarkt-in-der-waldsi
+ edlung-schlebusch/
+CATEGORIES:Märkte & Messen
+END:VEVENT
+BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/schuetzen-und-volksfest/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270530
 SUMMARY:Schlebuscher Schützen- und Volksfest 2027
@@ -2234,7 +2358,7 @@ CATEGORIES:Festivals & Open-Airs
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/naehcafe/2027-06-04-15-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270604T130000Z
 DTEND:20270604T160000Z
 SUMMARY:Nadel & Faden. Nähcafé
@@ -2251,7 +2375,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/chempark-tour/2027-06-05-1
  4-15/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270605T121500Z
 DTEND:20270605T131500Z
 SUMMARY:Chempark Tour
@@ -2268,7 +2392,7 @@ CATEGORIES:Führungen & Touren
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/naehcafe/2027-07-02-15-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270702T130000Z
 DTEND:20270702T160000Z
 SUMMARY:Nadel & Faden. Nähcafé
@@ -2285,7 +2409,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/chempark-tour/2027-07-03-1
  4-15/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270703T121500Z
 DTEND:20270703T131500Z
 SUMMARY:Chempark Tour
@@ -2302,7 +2426,7 @@ CATEGORIES:Führungen & Touren
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/bierboerse/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270712
 SUMMARY:Bierbörse Opladen 2027
@@ -2317,7 +2441,7 @@ CATEGORIES:Festivals & Open-Airs
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/naehcafe/2027-08-06-15-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270806T130000Z
 DTEND:20270806T160000Z
 SUMMARY:Nadel & Faden. Nähcafé
@@ -2333,7 +2457,7 @@ CATEGORIES:Tipps
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/naehcafe/2027-09-03-15-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20270903T130000Z
 DTEND:20270903T160000Z
 SUMMARY:Nadel & Faden. Nähcafé
@@ -2349,7 +2473,7 @@ CATEGORIES:Tipps
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/naehcafe/2027-10-01-15-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20271001T130000Z
 DTEND:20271001T160000Z
 SUMMARY:Nadel & Faden. Nähcafé
@@ -2366,7 +2490,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/chempark-tour/2027-10-02-1
  4-15/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20271002T121500Z
 DTEND:20271002T131500Z
 SUMMARY:Chempark Tour
@@ -2382,8 +2506,25 @@ URL:https://lust-auf-leverkusen.de/veranstaltung/chempark-tour/2027-10-02-1
 CATEGORIES:Führungen & Touren
 END:VEVENT
 BEGIN:VEVENT
+UID:https://lust-auf-leverkusen.de/veranstaltung/adler-modellspielzeugmaerk
+ te/2027-10-17-11-00/
+DTSTAMP:20261204T051639Z
+DTSTART:20271017T090000Z
+DTEND:20271017T130000Z
+SUMMARY:Adler Modellspielzeugmärkte
+DESCRIPTION:Entdecke seltene Modelleisenbahnen\, Modellautos\, Blechspielze
+ ug und mehr – kaufen\, tauschen und verkaufen bei den Adler Modellspielz
+ eugmärkten.\n\nKategorie: Märkte & Messen\n\nhttps://lust-auf-leverkusen
+ .de/veranstaltung/adler-modellspielzeugmaerkte/2027-10-17-11-00/
+LOCATION:Forum Leverkusen\, Am Büchelter Hof 9\, 51373\, Leverkusen
+GEO:51.034695;6.989814
+URL:https://lust-auf-leverkusen.de/veranstaltung/adler-modellspielzeugmaerk
+ te/2027-10-17-11-00/
+CATEGORIES:Märkte & Messen
+END:VEVENT
+BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/naehcafe/2027-11-05-15-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20271105T140000Z
 DTEND:20271105T170000Z
 SUMMARY:Nadel & Faden. Nähcafé
@@ -2400,7 +2541,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/chempark-tour/2027-11-06-1
  4-15/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20271106T131500Z
 DTEND:20271106T141500Z
 SUMMARY:Chempark Tour
@@ -2417,7 +2558,7 @@ CATEGORIES:Führungen & Touren
 END:VEVENT
 BEGIN:VEVENT
 UID:https://lust-auf-leverkusen.de/veranstaltung/naehcafe/2027-12-03-15-00/
-DTSTAMP:20261203T035147Z
+DTSTAMP:20261204T051639Z
 DTSTART:20271203T140000Z
 DTEND:20271203T170000Z
 SUMMARY:Nadel & Faden. Nähcafé
@@ -2430,5 +2571,23 @@ LOCATION:Stadtbibliothek Leverkusen\, Friedrich-Ebert-Platz 3D\, 51373\, Le
 GEO:51.033107;6.988526
 URL:https://lust-auf-leverkusen.de/veranstaltung/naehcafe/2027-12-03-15-00/
 CATEGORIES:Tipps
+END:VEVENT
+BEGIN:VEVENT
+UID:https://lust-auf-leverkusen.de/veranstaltung/chempark-tour/2027-12-04-1
+ 4-15/
+DTSTAMP:20261204T051639Z
+DTSTART:20271204T131500Z
+DTEND:20271204T141500Z
+SUMMARY:Chempark Tour
+DESCRIPTION:Erleben Sie die faszinierende Welt des CHEMPARK Leverkusen bei 
+ einer kostenlosen Tour hinter die Kulissen – spannende Einblicke und int
+ eressante Informationen inklusive!\n\nKategorie: Führungen & Touren\n\nht
+ tps://lust-auf-leverkusen.de/veranstaltung/chempark-tour/2027-12-04-14-15/
+LOCATION:CHEMPARK Leverkusen Tor 11\, Düsseldorfer Straße 611\, 51061\, K
+ öln
+GEO:51.007561;6.993312
+URL:https://lust-auf-leverkusen.de/veranstaltung/chempark-tour/2027-12-04-1
+ 4-15/
+CATEGORIES:Führungen & Touren
 END:VEVENT
 END:VCALENDAR
